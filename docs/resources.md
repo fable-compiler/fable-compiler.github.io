@@ -43,7 +43,6 @@ toc:
 * [Volca FM editor](https://magicmonty.github.io/volca-fm-editor) - A Patch editor for the Korg Volca FM made with Fable-Elmish-React which uses Web MIDI
 * [fable-webmidi-sample](https://github.com/magicmonty/fable-webmidi-sample) - A simple sample for making a Web MIDI application with fable
 * [fable-uploadcare](https://whitetigle.github.io/fable-uploadcare/) - A simple React sample to use [UploadCare](https://uploadcare.com) widget
-* [dexter](https://github.com/rajatsharma/dexter) - A minimal Pokemon search made with Fable, Feliz and Elmish. It demoes React components designed with Typesafe styling.
 * [FSharp React Starter](https://github.com/dam5s/fsharp-react-starter) - A starter application with examples of common architecture and testing patterns.
 * [F# trivia game](https://github.com/aaronpowell/ondotnet-fsharp-complete) - A trivia game written in Fable + F# Azure Functions, deployed to Azure Static Web Apps
 * [Bleeter](https://github.com/sumeetdas/Bleeter) - UI for GTA 5's microblogging site built using F# + Fable, React and Tailwind CSS
